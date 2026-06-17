@@ -1,6 +1,6 @@
 {
   "name": "@obliczeniowo/maps",
-  "version": "0.1.394",
+  "version": "0.1.396",
   "peerDependencies": {
     "@angular/common": "~20",
     "@angular/core": "^20",
